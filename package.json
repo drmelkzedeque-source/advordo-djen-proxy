@@ -1,0 +1,12 @@
+{
+  "name": "djen-proxy",
+  "version": "1.0.0",
+  "description": "Proxy brasileiro para a API do DJEN (CNJ)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
